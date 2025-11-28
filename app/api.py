@@ -6,16 +6,10 @@ from pydantic import BaseModel
 import torch
 from transformers import BertTokenizer
 import os
-from app.model.bert_lstm_model import BertLSTMClassifier
+from .model.bert_lstm_model import BertLSTMClassifier
 import re
 
 def preprocess_text(text: str) -> str:
-    """
-    Clean the text to match training preprocessing:
-    - Lowercase
-    - Remove extra spaces
-    - Remove special characters except basic punctuation
-    """
     text = text.lower().strip()                      # lowercase & strip spaces
     text = re.sub(r"\s+", " ", text)                # replace multiple spaces with single space
     text = re.sub(r"[^a-z0-9,.!? ]", "", text)      # keep letters, numbers, and punctuation

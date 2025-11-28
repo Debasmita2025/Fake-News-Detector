@@ -2,7 +2,7 @@ import torch
 from torch.utils.data import DataLoader, Dataset
 from transformers import BertTokenizer
 from sklearn.model_selection import train_test_split
-from model.bert_lstm_model import BertLSTMClassifier
+from app.model.bert_lstm_model import BertLSTMClassifier
 from preprocess import load_and_clean_data
 import torch.nn as nn
 import torch.optim as optim

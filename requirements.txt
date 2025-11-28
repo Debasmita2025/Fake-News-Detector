@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+torch
+torchvision
+torchaudio
+transformers
+pydantic
+jinja2
+aiofiles
